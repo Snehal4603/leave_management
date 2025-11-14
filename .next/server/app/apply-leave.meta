@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/apply-leave/layout,_N_T_/apply-leave/page,_N_T_/apply-leave"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/apply-leave/__PAGE__",
+    "/apply-leave",
+    "/_index",
+    "/_head"
+  ]
+}

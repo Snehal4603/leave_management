@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charSet="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      rel="preload"
+      as="script"
+      fetchPriority="low"
+      href="/_next/static/chunks/414e77373f8ff61c.js"
+    />
+
+    <script src="/_next/static/chunks/b105f7a153e03756.js" async=""></script>
+    <script src="/_next/static/chunks/6a8b6d0f04868e51.js" async=""></script>
+    <script src="/_next/static/chunks/turbopack-0ed8dd9775743dc5.js" async=""></script>
+    <script src="/_next/static/chunks/42879de7b8087bc9.js" async=""></script>
+    <script src="/_next/static/chunks/11f95636551f0f8d.js" async=""></script>
+
+    <script
+      src="/_next/static/chunks/a6dad97d9634a72d.js"
+      noModule=""
+    ></script>
+  </head>
+
+  <body>
+    <div hidden=""></div>
+
+    <div class="container">
+      <h1>Leave Management System</h1>
+
+      <div>
+        <h2>Admin - Manage Users</h2>
+
+        <h3>Create New User</h3>
+
+        <form>
+          <input placeholder="Name" name="name" />
+          <input placeholder="Email" name="email" />
+          <input placeholder="Password" name="password" />
+          <select name="role">
+            <option value="USER">USER</option>
+            <option value="ADMIN">ADMIN</option>
+          </select>
+          <input
+            placeholder="Total Leaves"
+            type="number"
+            name="totalLeaves"
+          />
+          <button type="submit">Create</button>
+        </form>
+
+        <h3>All Users</h3>
+
+        <table border="1" cellPadding="5">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Role</th>
+              <th>Total Leaves</th>
+              <th>Leaves Taken</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Next.js injected scripts -->
+    ...
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/admin/users/page": "/admin/users",
+  "/api/auth/route": "/api/auth",
+  "/api/leaves/[id]/route": "/api/leaves/[id]",
+  "/api/leaves/route": "/api/leaves",
+  "/api/users/[id]/route": "/api/users/[id]",
+  "/api/users/route": "/api/users",
+  "/apply-leave/page": "/apply-leave",
+  "/dashboard/page": "/dashboard",
+  "/leave-history/page": "/leave-history",
+  "/login/page": "/login",
+  "/reports/page": "/reports"
+}
